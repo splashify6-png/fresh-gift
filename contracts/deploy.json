@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "FreshGiftcb70",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
